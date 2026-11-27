@@ -1,0 +1,86 @@
+[
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "holder",
+    "record": {
+      "body": "north",
+      "person": "north-1",
+      "seat": "north",
+      "motion": "m-8",
+      "from_s": 0,
+      "to_s": 35
+    },
+    "cursor": 1
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "holder",
+    "record": {
+      "body": "north",
+      "person": "north-1",
+      "seat": "north",
+      "motion": "m-9",
+      "from_s": 0,
+      "to_s": 42
+    },
+    "cursor": 2
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "holder",
+    "record": {
+      "body": "south",
+      "person": "south-1",
+      "seat": "south",
+      "motion": "m-8",
+      "from_s": 0,
+      "to_s": 35
+    },
+    "cursor": 3
+  },
+  {
+    "at": 1,
+    "seen": 1,
+    "kind": "holder",
+    "record": {
+      "body": "south",
+      "person": "south-1",
+      "seat": "south",
+      "motion": "m-9",
+      "from_s": 0,
+      "to_s": 42
+    },
+    "cursor": 4
+  },
+  {
+    "at": 24,
+    "seen": 24,
+    "kind": "replacement",
+    "record": {
+      "body": "north",
+      "person": "north-2",
+      "seat": "north",
+      "motion": "m-9",
+      "from_s": 24,
+      "to_s": 42
+    },
+    "cursor": 5
+  },
+  {
+    "at": 31,
+    "seen": 31,
+    "kind": "retroactive",
+    "record": {
+      "body": "north",
+      "person": "north-2",
+      "seat": "north",
+      "motion": "m-8",
+      "from_s": 8,
+      "to_s": 35
+    },
+    "cursor": 6
+  }
+]

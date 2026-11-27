@@ -1,0 +1,85 @@
+[
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "motion",
+    "record": {
+      "meeting": "c-1",
+      "motion": "m-8",
+      "round": "r1",
+      "title": "桌面光源合作研究",
+      "quorum": 2,
+      "open_s": 8,
+      "deadline_s": 35,
+      "choices": [
+        "yes",
+        "no",
+        "abstain"
+      ]
+    },
+    "cursor": 1
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "motion",
+    "record": {
+      "meeting": "c-1",
+      "motion": "m-9",
+      "round": "r1",
+      "title": "联合暑期课程",
+      "quorum": 2,
+      "open_s": 8,
+      "deadline_s": 42,
+      "choices": [
+        "yes",
+        "no",
+        "abstain"
+      ]
+    },
+    "cursor": 2
+  },
+  {
+    "at": 7,
+    "seen": 7,
+    "kind": "checkin",
+    "record": {
+      "meeting": "c-1",
+      "person": "north-1",
+      "seat": "north"
+    },
+    "cursor": 3
+  },
+  {
+    "at": 7,
+    "seen": 7,
+    "kind": "checkin",
+    "record": {
+      "meeting": "c-1",
+      "person": "south-1",
+      "seat": "south"
+    },
+    "cursor": 4
+  },
+  {
+    "at": 27,
+    "seen": 27,
+    "kind": "checkin",
+    "record": {
+      "meeting": "c-1",
+      "person": "north-2",
+      "seat": "north"
+    },
+    "cursor": 5
+  },
+  {
+    "at": 35,
+    "seen": 35,
+    "kind": "closing-request",
+    "record": {
+      "motion": "m-8",
+      "round": "r1"
+    },
+    "cursor": 6
+  }
+]

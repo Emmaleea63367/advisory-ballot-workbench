@@ -1,0 +1,49 @@
+[
+  {
+    "at": 12,
+    "seen": 12,
+    "kind": "accepted",
+    "record": {
+      "motion": "m-8",
+      "round": "r1",
+      "ticket": "a7",
+      "choice": "yes"
+    },
+    "cursor": 1
+  },
+  {
+    "at": 17,
+    "seen": 17,
+    "kind": "accepted",
+    "record": {
+      "motion": "m-9",
+      "round": "r1",
+      "ticket": "a1",
+      "choice": "abstain"
+    },
+    "cursor": 2
+  },
+  {
+    "at": 34,
+    "seen": 34,
+    "kind": "pending",
+    "record": {
+      "motion": "m-8",
+      "round": "r1",
+      "ticket": "b7"
+    },
+    "cursor": 3
+  },
+  {
+    "at": 34,
+    "seen": 45,
+    "kind": "accepted",
+    "record": {
+      "motion": "m-8",
+      "round": "r1",
+      "ticket": "b7",
+      "choice": "no"
+    },
+    "cursor": 4
+  }
+]
